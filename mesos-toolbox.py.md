@@ -83,10 +83,10 @@ Remove local build.
 
 Remove locally stored Mesos sources for a given `--mesos-git-repository` repository:
 
-   $ mesos-toolbox.py remove-mesos-sources
-   You are about to remove Mesos sources for https://github.com/apache/mesos.git.
-   Are you sure you want to proceed? (y or yes to continue): y
-   $
+    $ mesos-toolbox.py remove-mesos-sources
+    You are about to remove Mesos sources for https://github.com/apache/mesos.git.
+    Are you sure you want to proceed? (y or yes to continue): y
+    $
 
 ### remove-packaging-sources
 
