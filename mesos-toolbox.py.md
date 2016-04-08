@@ -162,3 +162,7 @@ Copy everything until `-c`, paste in your terminal and run. In the container:
     cd /mesos-deb-packaging && ./build_mesos --src-dir /mesos-src
 
 You are set for debugging.
+
+## Command line options
+
+To be added.
