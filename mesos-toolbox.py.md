@@ -101,6 +101,8 @@ Remove locally stored `mesos-deb-packaging` sources for a given `--packaging-git
 
 Helper command. Check if all software required for this tool to work is installed.
 
+On OS X:
+
     $ mesos-toolbox.py check-this-system
     INFO:mesos-toolbox.py:Checking dependencies:
     INFO:mesos-toolbox.py: -> Docker?             : Yes
@@ -113,6 +115,13 @@ Helper command. Check if all software required for this tool to work is installe
     INFO:mesos-toolbox.py: -> automake?           : Yes
     INFO:mesos-toolbox.py: -> libtool?            : Yes
     INFO:mesos-toolbox.py: -> apr?                : Yes
+
+On Linux:
+
+    $ mesos-toolbox.py check-this-system
+    INFO:mesos-toolbox.py:Checking dependencies:
+    INFO:mesos-toolbox.py: -> Docker?             : Yes
+    INFO:mesos-toolbox.py: -> Git?                : Yes
 
 ## Docker images
 
