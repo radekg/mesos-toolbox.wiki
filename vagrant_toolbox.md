@@ -6,6 +6,7 @@ Launch a local Vagrant cluster using Mesos built with `mesos-toolbox` and marath
 
 In order to launch a cluster, Mesos and Marathon have to be prebuilt. As an example, to build Mesos for Ubuntu Xenial:
 
+    mesos-toolbox.py show-releases
     mesos-toolbox.py build --mesos-version 1.1.0 --os ubuntu:xenial
 
 To build Marathon 1.4.1:
